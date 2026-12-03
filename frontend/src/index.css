@@ -1,0 +1,37 @@
+:root {
+  --bg: #0d1b1e;
+  --panel: #14292e;
+  --ink: #f1f7f4;
+  --muted: #9fb8b2;
+  --accent: #b6e04a;
+  --alert: #ff7a45;
+  --line: #25464d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; line-height: 1.5; }
+.container { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+.site-header { background: var(--panel); border-bottom: 3px solid var(--accent); }
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; flex-wrap: wrap; }
+.brand { font-size: 1.35rem; font-weight: 800; letter-spacing: 0.02em; }
+.greeting { margin: 0; color: var(--muted); }
+.greeting strong { color: var(--accent); }
+main.container { padding-top: 28px; padding-bottom: 48px; display: grid; gap: 24px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--alert); border-radius: 10px; padding: 20px 24px; }
+.card h2 { margin: 0 0 12px; font-size: 1.25rem; }
+.nav { display: flex; gap: 20px; }
+.nav a { color: var(--muted); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+.nav a:hover { color: var(--ink); }
+.nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+.muted { color: var(--muted); margin: 16px 0 6px; }
+.item-list, .order-list { list-style: none; margin: 0 0 12px; padding: 0; }
+.item-list li, .order-list li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+.subtotal { margin: 0 0 4px; text-align: right; color: var(--muted); }
+.total { margin: 0; text-align: right; font-size: 1.1rem; }
+.total strong { color: var(--accent); }
+.form-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; margin: 0 0 16px; }
+.form-row label { display: grid; gap: 4px; color: var(--muted); font-size: 0.9rem; }
+.form-row select, .form-row input { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font: inherit; min-width: 150px; }
+button { background: var(--accent); color: #142006; border: 0; border-radius: 6px; padding: 9px 16px; font: inherit; font-weight: 700; cursor: pointer; }
+.result { margin: 0; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 8px; }
+.result strong { color: var(--accent); }
+.error { color: var(--alert); margin: 0; }

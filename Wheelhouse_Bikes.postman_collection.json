@@ -1,0 +1,92 @@
+{
+  "info": {
+    "name": "Wheelhouse Bikes API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "API is up",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": []
+        }
+      }
+    },
+    {
+      "name": "List bikes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/bikes",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "bikes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create rental",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/rentals",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "rentals"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 7,\n  \"bikeId\": 1,\n  \"hours\": 2\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Rental receipt",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/rentals/1/receipt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "rentals",
+            "1",
+            "receipt"
+          ]
+        }
+      }
+    }
+  ]
+}
